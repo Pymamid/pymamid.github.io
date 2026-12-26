@@ -663,10 +663,6 @@ article.project button.expand.red {
     margin-bottom: 0;
 }
 
-.blog-section > p {
-	max-width: none;
-}
-
 /* Index-specific tweaks: make titles clearly clickable and smaller than the section heading */
 .blog-section .blog-post h4 a {
 	color: var(--primary-color);
